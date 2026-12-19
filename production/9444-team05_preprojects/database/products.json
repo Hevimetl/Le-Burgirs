@@ -1,0 +1,82 @@
+[
+  {
+    "productName": "Chickenjoy",
+    "description": "Crispy and juicy fried chicken",
+    "price": 89.0,
+    "quantity": 2,
+    "isAvailable": false,
+    "image": "src/images/Products/1pc-Chickenjoy-Solo.png"
+  },
+  {
+    "productName": "Yumburger",
+    "description": "Classic burger with special dressing",
+    "price": 45.0,
+    "quantity": 16,
+    "isAvailable": false,
+    "image": "src/images/Products/Yumburger-Solo.png"
+  },
+  {
+    "productName": "Jolly Hotdog",
+    "description": "Hotdog sandwich with cheese and special sauce",
+    "price": 70.0,
+    "quantity": 9,
+    "isAvailable": false,
+    "image": "src/images/Products/jolly-hotdog.png"
+  },
+  {
+    "productName": "Peach Mango Pie",
+    "description": "Fried pie with peach and mango filling",
+    "price": 45.0,
+    "quantity": 1,
+    "isAvailable": false,
+    "image": "src/images/products/Peach-Mango-Pie.png"
+  },
+  {
+    "productName": "Jolly Crispy Fries",
+    "description": "Golden crispy fries with a tasty seasoning",
+    "price": 65.0,
+    "quantity": 11,
+    "isAvailable": false,
+    "image": "src/images/Products/fries.png"
+  },
+  {
+    "productName": "Jollibee Sundae",
+    "description": "Soft-serve vanilla ice cream with rich chocolate topping",
+    "price": 45.0,
+    "quantity": 146,
+    "isAvailable": false,
+    "image": "src/images/Products/sunday.png"
+  },
+  {
+    "productName": "Jolly Float",
+    "description": "Coca-Cola float with vanilla ice cream",
+    "price": 50.0,
+    "quantity": 10,
+    "isAvailable": false,
+    "image": "src/images/Products/float.png"
+  },
+  {
+    "productName": "Burger Steak",
+    "description": "Beef patties topped with mushroom gravy, served with rice",
+    "price": 85.0,
+    "quantity": 18,
+    "isAvailable": false,
+    "image": "src/images/Products/1-pc Burger Steak.png"
+  },
+  {
+    "productName": "Pineapple Juice",
+    "description": "Refreshing pineapple juice made from real fruit",
+    "price": 45.0,
+    "quantity": 4,
+    "isAvailable": false,
+    "image": "src/images/Products/pineapple.png"
+  },
+  {
+    "productName": "ChieckSpag",
+    "description": "Refreshing pineapple juice made from real fruit",
+    "price": 95.0,
+    "quantity": 10,
+    "isAvailable": false,
+    "image": "src/images/Products/pineapple.png"
+  }
+]

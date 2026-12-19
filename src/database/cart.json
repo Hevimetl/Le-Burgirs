@@ -1,0 +1,28 @@
+[
+  {
+    "username": "Piamonte",
+    "items": [
+      {
+        "productName": "Chickenjoy",
+        "description": "Crispy and juicy fried chicken",
+        "price": 89.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/products/1pc-Chickenjoy-Solo.png"
+      }
+    ]
+  },
+  {
+    "username": "Jared",
+    "items": [
+      {
+        "productName": "Jolly Float",
+        "description": "Coca-Cola float with vanilla ice cream",
+        "price": 50.0,
+        "quantity": 20,
+        "isAvailable": false,
+        "image": "src/images/Products/float.png"
+      }
+    ]
+  }
+]

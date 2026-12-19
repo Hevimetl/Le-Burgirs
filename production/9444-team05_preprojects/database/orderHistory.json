@@ -1,0 +1,263 @@
+[
+        {
+            "orderId": 1,
+            "customerNumber": 1,
+            "totalPrice": 260.0,
+            "username": "lolo",
+            "date": "2025-02-18",
+            "items": [
+                {
+                    "productName": "Jolly Spaghetti",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 130.0,
+                    "quantity": 2,
+                    "isAvailable": true
+                }
+            ]
+        },
+        {
+            "orderId": 2,
+            "customerNumber": 3,
+            "totalPrice": 90.0,
+            "username": "lolo",
+            "date": "2025-03-11",
+            "items": [
+                {
+                    "productName": "Jollibee Sundae",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 45.0,
+                    "quantity": 2,
+                    "isAvailable": true
+                }
+            ]
+        },
+        {
+            "orderId": 3,
+            "customerNumber": 1,
+            "totalPrice": 70.0,
+            "username": "lolo",
+            "date": "2025-03-11",
+            "items": [
+                {
+                    "productName": "Jolly Hotdog",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 70.0,
+                    "quantity": 1,
+                    "isAvailable": true
+                }
+            ]
+        },
+        {
+            "orderId": 4,
+            "customerNumber": 2,
+            "totalPrice": 140.0,
+            "username": "lolo",
+            "date": "2025-03-11",
+            "items": [
+                {
+                    "productName": "Jolly Hotdog",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 70.0,
+                    "quantity": 2,
+                    "isAvailable": true
+                }
+            ]
+        },
+        {
+            "orderId": 5,
+            "customerNumber": 1,
+            "totalPrice": 70.0,
+            "username": "lolo",
+            "date": "2025-03-12",
+            "items": [
+                {
+                    "productName": "Jolly Hotdog",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 70.0,
+                    "quantity": 1,
+                    "isAvailable": true
+                }
+            ]
+        },
+        {
+            "orderId": 6,
+            "customerNumber": 1,
+            "totalPrice": 45.0,
+            "username": "lolo",
+            "date": "2025-03-12",
+            "items": [
+                {
+                    "productName": "Yumburger",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 45.0,
+                    "quantity": 1,
+                    "isAvailable": true
+                }
+            ]
+        },
+        {
+            "orderId": 7,
+            "customerNumber": 2,
+            "totalPrice": 0.0,
+            "username": "lolo",
+            "date": "2025-03-12",
+            "items": []
+        },
+        {
+            "orderId": 8,
+            "customerNumber": 1,
+            "totalPrice": 70.0,
+            "username": "lolo",
+            "date": "2025-03-12",
+            "items": [
+                {
+                    "productName": "Jolly Hotdog",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 70.0,
+                    "quantity": 1,
+                    "isAvailable": true
+                }
+            ]
+        },
+        {
+            "orderId": 9,
+            "customerNumber": 2,
+            "totalPrice": 45.0,
+            "username": "lolo",
+            "date": "2025-03-12",
+            "items": [
+                {
+                    "productName": "Jollibee Sundae",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 45.0,
+                    "quantity": 1,
+                    "isAvailable": true
+                }
+            ]
+        },
+        {
+            "orderId": 10,
+            "customerNumber": 3,
+            "totalPrice": 0.0,
+            "username": "lolo",
+            "date": "2025-03-12",
+            "items": []
+        },
+        {
+            "orderId": 11,
+            "customerNumber": 10,
+            "totalPrice": 45.0,
+            "username": "lolo",
+            "date": "2025-03-12",
+            "items": [
+                {
+                    "productName": "Yumburger",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 45.0,
+                    "quantity": 1,
+                    "isAvailable": true
+                }
+            ]
+        },
+        {
+            "orderId": 12,
+            "customerNumber": 11,
+            "totalPrice": 45.0,
+            "username": "lolo",
+            "date": "2025-03-12",
+            "items": [
+                {
+                    "productName": "Jollibee Sundae",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 45.0,
+                    "quantity": 1,
+                    "isAvailable": true
+                }
+            ]
+        },
+        {
+            "orderId": 13,
+            "customerNumber": 12,
+            "totalPrice": 135.0,
+            "username": "lolo",
+            "date": "2025-03-12",
+            "items": [
+                {
+                    "productName": "Jollibee Sundae",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 45.0,
+                    "quantity": 3,
+                    "isAvailable": true
+                }
+            ]
+        },
+        {
+            "orderId": 14,
+            "customerNumber": 1,
+            "totalPrice": 370.0,
+            "username": "lolo",
+            "date": "2025-03-12",
+            "items": [
+                {
+                    "productName": "Yumburger",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 45.0,
+                    "quantity": 2,
+                    "isAvailable": true
+                },
+                {
+                    "productName": "Jolly Hotdog",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 70.0,
+                    "quantity": 2,
+                    "isAvailable": true
+                },
+                {
+                    "productName": "Jolly Hotdog",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 70.0,
+                    "quantity": 2,
+                    "isAvailable": true
+                }
+            ]
+        },
+        {
+            "orderId": 15,
+            "customerNumber": 1,
+            "totalPrice": 45.0,
+            "username": "lolo",
+            "date": "2025-03-12",
+            "items": [
+                {
+                    "productName": "Peach Mango Pie",
+                    "productType": "Category",
+                    "description": "Description",
+                    "price": 45.0,
+                    "quantity": 1,
+                    "isAvailable": true
+                }
+            ]
+        },
+        {
+            "orderId": 16,
+            "customerNumber": 2,
+            "totalPrice": 0.0,
+            "username": "lolo",
+            "date": "2025-03-12",
+            "items": []
+        }
+    ]

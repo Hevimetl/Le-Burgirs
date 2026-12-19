@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="gson-2.12.3">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/out/production/9444-team05_preprojects/jars/gson-2.12.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

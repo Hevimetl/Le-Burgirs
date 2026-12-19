@@ -1,0 +1,32 @@
+[
+  {
+    "timestamp": "2025-03-25 14:06:54",
+    "user": "server",
+    "transaction": "Start",
+    "data": "RMI Server started on port 1099"
+  },
+  {
+    "timestamp": "2025-03-25 14:07:46",
+    "user": "server",
+    "transaction": "Start",
+    "data": "RMI Server started on port 1099"
+  },
+  {
+    "timestamp": "2025-03-25 14:08:02",
+    "user": "lolo",
+    "transaction": "Login",
+    "data": "User logged in successfully."
+  },
+  {
+    "timestamp": "2025-03-25 14:08:05",
+    "user": "lolo",
+    "transaction": "Logout",
+    "data": "User disconnected from server."
+  },
+  {
+    "timestamp": "2025-03-25 14:08:14",
+    "user": "server",
+    "transaction": "Start",
+    "data": "RMI Server started on port 1099"
+  }
+]

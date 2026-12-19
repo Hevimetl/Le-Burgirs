@@ -1,0 +1,52 @@
+[
+  {
+    "userName": "lola",
+    "password": "amor",
+    "isManager": true
+  },
+  {
+    "userName": "lolo",
+    "password": "amor",
+    "isManager": false
+  },
+  {
+    "userName": "2243780",
+    "password": "Adrian021!",
+    "isManager": false
+  },
+  {
+    "userName": "Talavera",
+    "password": "Talavera123!",
+    "isManager": true
+  },
+  {
+    "userName": "Piamonte",
+    "password": "Piamonte!123",
+    "isManager": false
+  },
+  {
+    "userName": "Jared",
+    "password": "Jared123!",
+    "isManager": false
+  },
+  {
+    "userName": "Aoay",
+    "password": "Aoay123!",
+    "isManager": false
+  },
+  {
+    "userName": "lolaaa",
+    "password": "LolaAmor123!",
+    "isManager": false
+  },
+  {
+    "userName": "Tester",
+    "password": "Tester123!",
+    "isManager": false
+  },
+  {
+    "userName": "Tester2",
+    "password": "Tester123!",
+    "isManager": false
+  }
+]

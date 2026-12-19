@@ -1,0 +1,696 @@
+[
+  {
+    "orderId": 1,
+    "items": [
+      {
+        "productName": "Jolly Spaghetti",
+        "description": "Description",
+        "price": 130.0,
+        "quantity": 2,
+        "isAvailable": true
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 260.0,
+    "username": "lolo",
+    "date": "2025-02-18"
+  },
+  {
+    "orderId": 2,
+    "items": [
+      {
+        "productName": "Jollibee Sundae",
+        "description": "Description",
+        "price": 45.0,
+        "quantity": 2,
+        "isAvailable": true
+      }
+    ],
+    "customerNumber": 3,
+    "totalPrice": 90.0,
+    "username": "lolo",
+    "date": "2025-03-11"
+  },
+  {
+    "orderId": 3,
+    "items": [
+      {
+        "productName": "Jolly Hotdog",
+        "description": "Description",
+        "price": 70.0,
+        "quantity": 1,
+        "isAvailable": true
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 70.0,
+    "username": "lolo",
+    "date": "2025-03-11"
+  },
+  {
+    "orderId": 4,
+    "items": [
+      {
+        "productName": "Jolly Hotdog",
+        "description": "Description",
+        "price": 70.0,
+        "quantity": 2,
+        "isAvailable": true
+      }
+    ],
+    "customerNumber": 2,
+    "totalPrice": 140.0,
+    "username": "lolo",
+    "date": "2025-03-11"
+  },
+  {
+    "orderId": 5,
+    "items": [
+      {
+        "productName": "Jolly Hotdog",
+        "description": "Description",
+        "price": 70.0,
+        "quantity": 1,
+        "isAvailable": true
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 70.0,
+    "username": "lolo",
+    "date": "2025-03-12"
+  },
+  {
+    "orderId": 6,
+    "items": [
+      {
+        "productName": "Yumburger",
+        "description": "Description",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": true
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-12"
+  },
+  {
+    "orderId": 7,
+    "items": [],
+    "customerNumber": 2,
+    "totalPrice": 0.0,
+    "username": "lolo",
+    "date": "2025-03-12"
+  },
+  {
+    "orderId": 8,
+    "items": [
+      {
+        "productName": "Jolly Hotdog",
+        "description": "Description",
+        "price": 70.0,
+        "quantity": 1,
+        "isAvailable": true
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 70.0,
+    "username": "lolo",
+    "date": "2025-03-12"
+  },
+  {
+    "orderId": 9,
+    "items": [
+      {
+        "productName": "Jollibee Sundae",
+        "description": "Description",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": true
+      }
+    ],
+    "customerNumber": 2,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-12"
+  },
+  {
+    "orderId": 10,
+    "items": [],
+    "customerNumber": 3,
+    "totalPrice": 0.0,
+    "username": "lolo",
+    "date": "2025-03-12"
+  },
+  {
+    "orderId": 11,
+    "items": [
+      {
+        "productName": "Yumburger",
+        "description": "Description",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": true
+      }
+    ],
+    "customerNumber": 10,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-12"
+  },
+  {
+    "orderId": 12,
+    "items": [
+      {
+        "productName": "Jollibee Sundae",
+        "description": "Description",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": true
+      }
+    ],
+    "customerNumber": 11,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-12"
+  },
+  {
+    "orderId": 13,
+    "items": [
+      {
+        "productName": "ChieckSpag",
+        "description": "Refreshing pineapple juice made from real fruit",
+        "price": 95.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/pineapple.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 95.0,
+    "username": "lolo",
+    "date": "2025-03-24"
+  },
+  {
+    "orderId": 14,
+    "items": [
+      {
+        "productName": "Pineapple Juice",
+        "description": "Refreshing pineapple juice made from real fruit",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/pineapple.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-24"
+  },
+  {
+    "orderId": 15,
+    "items": [
+      {
+        "productName": "Pineapple Juice",
+        "description": "Refreshing pineapple juice made from real fruit",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/pineapple.png"
+      }
+    ],
+    "customerNumber": 2,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-24"
+  },
+  {
+    "orderId": 16,
+    "items": [
+      {
+        "productName": "ChieckSpag",
+        "description": "Refreshing pineapple juice made from real fruit",
+        "price": 95.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/pineapple.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 95.0,
+    "username": "lolo",
+    "date": "2025-03-24"
+  },
+  {
+    "orderId": 17,
+    "items": [
+      {
+        "productName": "Jolly Crispy Fries",
+        "description": "Golden crispy fries with a tasty seasoning",
+        "price": 65.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/fries.png"
+      }
+    ],
+    "customerNumber": 2,
+    "totalPrice": 65.0,
+    "username": "lolo",
+    "date": "2025-03-24"
+  },
+  {
+    "orderId": 18,
+    "items": [
+      {
+        "productName": "Burger Steak",
+        "description": "Beef patties topped with mushroom gravy, served with rice",
+        "price": 85.0,
+        "quantity": 2,
+        "isAvailable": false,
+        "image": "src/images/Products/1-pc Burger Steak.png"
+      }
+    ],
+    "customerNumber": 3,
+    "totalPrice": 170.0,
+    "username": "lolo",
+    "date": "2025-03-24"
+  },
+  {
+    "orderId": 19,
+    "items": [
+      {
+        "productName": "Jollibee Sundae",
+        "description": "Soft-serve vanilla ice cream with rich chocolate topping",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/sunday.png"
+      }
+    ],
+    "customerNumber": 4,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-24"
+  },
+  {
+    "orderId": 20,
+    "items": [
+      {
+        "productName": "Jollibee Sundae",
+        "description": "Soft-serve vanilla ice cream with rich chocolate topping",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/sunday.png"
+      }
+    ],
+    "customerNumber": 5,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-24"
+  },
+  {
+    "orderId": 21,
+    "items": [
+      {
+        "productName": "Jolly Crispy Fries",
+        "description": "Golden crispy fries with a tasty seasoning",
+        "price": 65.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/fries.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 65.0,
+    "username": "lolo",
+    "date": "2025-03-24"
+  },
+  {
+    "orderId": 22,
+    "items": [
+      {
+        "productName": "Burger Steak",
+        "description": "Beef patties topped with mushroom gravy, served with rice",
+        "price": 85.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/1-pc Burger Steak.png"
+      }
+    ],
+    "customerNumber": 2,
+    "totalPrice": 85.0,
+    "username": "lolo",
+    "date": "2025-03-24"
+  },
+  {
+    "orderId": 23,
+    "items": [
+      {
+        "productName": "Jollibee Sundae",
+        "description": "Soft-serve vanilla ice cream with rich chocolate topping",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/sunday.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-24"
+  },
+  {
+    "orderId": 24,
+    "items": [
+      {
+        "productName": "Jolly Float",
+        "description": "Coca-Cola float with vanilla ice cream",
+        "price": 50.0,
+        "quantity": 20,
+        "isAvailable": false,
+        "image": "src/images/Products/float.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 1000.0,
+    "username": "loli",
+    "date": "2025-03-24"
+  },
+  {
+    "orderId": 25,
+    "items": [
+      {
+        "productName": "Jolly Hotdog",
+        "description": "Hotdog sandwich with cheese and special sauce",
+        "price": 70.0,
+        "quantity": 1,
+        "isAvailable": true,
+        "image": "src/images/Products/jolly-hotdog.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 70.0,
+    "username": "loli",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 26,
+    "items": [
+      {
+        "productName": "Jolly Hotdog",
+        "description": "Hotdog sandwich with cheese and special sauce",
+        "price": 70.0,
+        "quantity": 1,
+        "isAvailable": true,
+        "image": "src/images/Products/jolly-hotdog.png"
+      }
+    ],
+    "customerNumber": 3,
+    "totalPrice": 70.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 27,
+    "items": [
+      {
+        "productName": "Jolly Hotdog",
+        "description": "Hotdog sandwich with cheese and special sauce",
+        "price": 70.0,
+        "quantity": 1,
+        "isAvailable": true,
+        "image": "src/images/Products/jolly-hotdog.png"
+      }
+    ],
+    "customerNumber": 4,
+    "totalPrice": 70.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 28,
+    "items": [
+      {
+        "productName": "Peach Mango Pie",
+        "description": "Fried pie with peach and mango filling",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": true,
+        "image": "src/images/products/Peach-Mango-Pie.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 29,
+    "items": [
+      {
+        "productName": "Burger Steak",
+        "description": "Beef patties topped with mushroom gravy, served with rice",
+        "price": 85.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/1-pc Burger Steak.png"
+      }
+    ],
+    "customerNumber": 2,
+    "totalPrice": 85.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 30,
+    "items": [
+      {
+        "productName": "Jollibee Sundae",
+        "description": "Soft-serve vanilla ice cream with rich chocolate topping",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/sunday.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 45.0,
+    "username": "loli",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 31,
+    "items": [
+      {
+        "productName": "Jolly Crispy Fries",
+        "description": "Golden crispy fries with a tasty seasoning",
+        "price": 65.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/fries.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 65.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 32,
+    "items": [
+      {
+        "productName": "Peach Mango Pie",
+        "description": "Fried pie with peach and mango filling",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": true,
+        "image": "src/images/products/Peach-Mango-Pie.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 45.0,
+    "username": "loli",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 33,
+    "items": [
+      {
+        "productName": "Peach Mango Pie",
+        "description": "Fried pie with peach and mango filling",
+        "price": 45.0,
+        "quantity": 2,
+        "isAvailable": true,
+        "image": "src/images/products/Peach-Mango-Pie.png"
+      }
+    ],
+    "customerNumber": 2,
+    "totalPrice": 90.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 34,
+    "items": [
+      {
+        "productName": "Peach Mango Pie",
+        "description": "Fried pie with peach and mango filling",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": true,
+        "image": "src/images/products/Peach-Mango-Pie.png"
+      }
+    ],
+    "customerNumber": 3,
+    "totalPrice": 45.0,
+    "username": "loli",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 35,
+    "items": [
+      {
+        "productName": "Peach Mango Pie",
+        "description": "Fried pie with peach and mango filling",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": true,
+        "image": "src/images/products/Peach-Mango-Pie.png"
+      }
+    ],
+    "customerNumber": 4,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 36,
+    "items": [
+      {
+        "productName": "Peach Mango Pie",
+        "description": "Fried pie with peach and mango filling",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": true,
+        "image": "src/images/products/Peach-Mango-Pie.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 37,
+    "items": [
+      {
+        "productName": "Peach Mango Pie",
+        "description": "Fried pie with peach and mango filling",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": true,
+        "image": "src/images/products/Peach-Mango-Pie.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 38,
+    "items": [
+      {
+        "productName": "Jolly Hotdog",
+        "description": "Hotdog sandwich with cheese and special sauce",
+        "price": 70.0,
+        "quantity": 1,
+        "isAvailable": true,
+        "image": "src/images/Products/jolly-hotdog.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 70.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 39,
+    "items": [
+      {
+        "productName": "Jolly Hotdog",
+        "description": "Hotdog sandwich with cheese and special sauce",
+        "price": 70.0,
+        "quantity": 1,
+        "isAvailable": true,
+        "image": "src/images/Products/jolly-hotdog.png"
+      }
+    ],
+    "customerNumber": 2,
+    "totalPrice": 70.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 40,
+    "items": [
+      {
+        "productName": "Jollibee Sundae",
+        "description": "Soft-serve vanilla ice cream with rich chocolate topping",
+        "price": 45.0,
+        "quantity": 1,
+        "isAvailable": false,
+        "image": "src/images/Products/sunday.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 45.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 41,
+    "items": [
+      {
+        "productName": "Jolly Float",
+        "description": "Coca-Cola float with vanilla ice cream",
+        "price": 50.0,
+        "quantity": 1,
+        "isAvailable": true,
+        "image": "src/images/Products/float.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 50.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  },
+  {
+    "orderId": 42,
+    "items": [
+      {
+        "productName": "ChieckSpag",
+        "description": "Refreshing pineapple juice made from real fruit",
+        "price": 95.0,
+        "quantity": 2,
+        "isAvailable": false,
+        "image": "src/images/Products/pineapple.png"
+      },
+      {
+        "productName": "Chickenjoy",
+        "description": "Crispy and juicy fried chicken",
+        "price": 89.0,
+        "quantity": 1,
+        "isAvailable": true,
+        "image": "src/images/products/1pc-Chickenjoy-Solo.png"
+      }
+    ],
+    "customerNumber": 1,
+    "totalPrice": 279.0,
+    "username": "lolo",
+    "date": "2025-03-25"
+  }
+]

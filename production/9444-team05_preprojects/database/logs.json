@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2025-03-14 02:04:44",
+    "user": "server",
+    "transaction": "Start",
+    "data": "Server started on port 1234"
+  },
+  {
+    "timestamp": "2025-03-14 02:04:57",
+    "user": "server",
+    "transaction": "Info",
+    "data": "Server is not running."
+  },
+  {
+    "timestamp": "2025-03-14 02:05:03",
+    "user": "server",
+    "transaction": "Error",
+    "data": "Error starting server: internal error: ObjID already in use"
+  }
+]

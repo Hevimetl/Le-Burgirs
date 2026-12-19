@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Le Burgirs - a polished static food ordering showcase">
+    <title>Le Burgirs | Food Ordering Showcase</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="login-screen" class="login-screen">
+        <main class="login-layout">
+            <section class="login-art" aria-label="Le Burgirs login">
+                <form id="login-form" class="login-form">
+                    <label for="username">Username:</label>
+                    <input id="username" name="username" type="text" placeholder="Username" autocomplete="username">
+                    <label for="password">Password:</label>
+                    <input id="password" name="password" type="password" placeholder="Password" autocomplete="current-password">
+                    <button class="login-button login-button--primary" type="submit">SIGN IN</button>
+                    <button id="guest-login" class="login-button login-button--guest" type="button">LOGIN AS GUEST</button>
+                    <p class="register-copy">Dont have an account yet?
+                        <button id="register-link" type="button">REGISTER HERE!</button>
+                    </p>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <div id="app" class="app hidden" aria-hidden="true">
+        <aside class="sidebar">
+            <a class="brand brand--sidebar" href="#" data-view="menu" aria-label="Le Burgirs menu">
+                <img src="../src/images/LeBurgirs_Logo(90x100).png" alt="">
+                <span>LE BURGIRS</span>
+            </a>
+            <nav class="sidebar-nav" aria-label="Main navigation">
+                <button class="nav-item active" type="button" data-view="menu">
+                    <span class="nav-icon">⌂</span><span>Menu</span>
+                </button>
+                <button class="nav-item" type="button" data-view="history">
+                    <span class="nav-icon">↻</span><span>My Orders</span>
+                </button>
+                <button class="nav-item" type="button" data-view="about">
+                    <span class="nav-icon">i</span><span>About</span>
+                </button>
+            </nav>
+            <button id="logout-button" class="nav-item nav-item--logout" type="button">
+                <span class="nav-icon">↪</span><span>Exit</span>
+            </button>
+        </aside>
+
+        <main class="app-main">
+            <header class="topbar">
+                <button id="menu-toggle" class="icon-button menu-toggle" type="button" aria-label="Open menu">☰</button>
+                <div>
+                    <p class="topbar-kicker">WELCOME BACK</p>
+                    <h2 id="welcome-name">Guest</h2>
+                </div>
+                <div class="topbar-actions">
+                    <label class="search-box" for="menu-search">
+                        <span aria-hidden="true">⌕</span>
+                        <input id="menu-search" type="search" placeholder="Search your cravings">
+                    </label>
+                    <button id="cart-button" class="cart-button" type="button" aria-label="Open cart">
+                        <span aria-hidden="true">🛒</span>
+                        <span>Cart</span>
+                        <b id="cart-count">0</b>
+                    </button>
+                </div>
+            </header>
+
+            <section id="menu-view" class="view active">
+                <div class="hero">
+                    <div class="hero-copy">
+                        <p class="eyebrow eyebrow--dark">SAVOR THY FLAVOR!</p>
+                        <h1>Crave it.<br><em>We make it.</em></h1>
+                        <p>Hand-picked favorites, made fresh and ready for your next delicious moment.</p>
+                        <button id="browse-menu" class="button button--light" type="button">Browse the menu <span>↓</span></button>
+                    </div>
+                    <div class="hero-art">
+                        <span class="hero-badge">FRESH<br><strong>DAILY</strong></span>
+                        <img src="../src/images/SAVOR THY FLAVOR!.png" alt="Savor thy flavor">
+                    </div>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow eyebrow--dark">OUR FAVORITES</p>
+                        <h2>Pick your perfect plate</h2>
+                    </div>
+                    <div id="category-tabs" class="category-tabs" role="tablist" aria-label="Menu categories">
+                        <button class="category-tab active" type="button" data-category="All">All</button>
+                        <button class="category-tab" type="button" data-category="Meals">Meals</button>
+                        <button class="category-tab" type="button" data-category="Sides">Sides</button>
+                        <button class="category-tab" type="button" data-category="Desserts">Desserts</button>
+                    </div>
+                </div>
+                <div id="menu-grid" class="menu-grid"></div>
+            </section>
+
+            <section id="history-view" class="view">
+                <div class="page-title">
+                    <p class="eyebrow eyebrow--dark">YOUR ACTIVITY</p>
+                    <h1>Order history</h1>
+                    <p>A clear record of your recent Le Burgirs orders.</p>
+                </div>
+                <div class="history-card">
+                    <div class="history-card__header">
+                        <div><strong>Recent orders</strong><span>Static showcase data</span></div>
+                        <button id="clear-history" class="button button--ghost button--small" type="button">Clear demo history</button>
+                    </div>
+                    <div id="history-list" class="history-list"></div>
+                </div>
+            </section>
+
+            <section id="about-view" class="view">
+                <div class="about-layout">
+                    <div class="about-copy">
+                        <p class="eyebrow eyebrow--dark">ABOUT LE BURGIRS</p>
+                        <h1>Comfort food,<br><em>crafted with care.</em></h1>
+                        <p>Le Burgirs is a college food ordering concept made to feel warm, fast, and familiar. This static showcase keeps every screen available without a live server.</p>
+                        <div class="about-values">
+                            <div><span>01</span><strong>Fresh favorites</strong><p>A focused menu of crowd-pleasing classics.</p></div>
+                            <div><span>02</span><strong>Simple ordering</strong><p>Clear choices, quick quantity controls, and no clutter.</p></div>
+                            <div><span>03</span><strong>Built for demos</strong><p>Every view works with clean static fallback data.</p></div>
+                        </div>
+                    </div>
+                    <div class="about-art">
+                        <img src="../src/images/About us.png" alt="About Le Burgirs">
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <div id="cart-overlay" class="cart-overlay"></div>
+        <aside id="cart-panel" class="cart-panel" aria-labelledby="cart-title" aria-hidden="true">
+            <header class="cart-panel__header">
+                <div>
+                    <p class="eyebrow eyebrow--dark">YOUR ORDER</p>
+                    <h2 id="cart-title">Cart summary</h2>
+                </div>
+                <button id="close-cart" class="icon-button" type="button" aria-label="Close cart">×</button>
+            </header>
+            <div id="cart-items" class="cart-items"></div>
+            <div class="cart-empty" id="cart-empty">
+                <span>🛍</span>
+                <strong>Your cart is hungry</strong>
+                <p>Add a favorite from the menu to get started.</p>
+            </div>
+            <footer class="cart-footer">
+                <div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal">₱0.00</strong></div>
+                <div class="summary-row"><span>Service fee</span><strong>₱0.00</strong></div>
+                <div class="summary-row summary-row--total"><span>Total</span><strong id="cart-total">₱0.00</strong></div>
+                <button id="checkout-button" class="button button--primary button--wide" type="button" disabled>Checkout</button>
+            </footer>
+        </aside>
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
